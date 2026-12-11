@@ -2,7 +2,7 @@
 
 A programmable lighting installation for an outdoor Christmas tree, built on three Arduino Nano controllers and WS2812B addressable RGB LEDs. LED boards, an illuminated star and a running-light strip each have their own controller and their own animation, so the tree is never static.
 
-![System schematic](schematic.png)
+
 
 ## How it works
 
